@@ -1,0 +1,6 @@
+<svg width="200" height="200" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <rect width="100%" height="100%" fill="#f0f2f5"/>
+  <rect x="55.5" y="49.5" width="89" height="101" rx="9.5" fill="#333"/>
+  <rect x="60.5" y="59.5" width="79" height="71" fill="hsl(169, 70%, 60%)"/>
+  <circle cx="100" cy="140.5" r="5.75" fill="hsl(269, 70%, 60%)"/>
+</svg>
